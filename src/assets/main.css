@@ -1,0 +1,27 @@
+/* src/assets/main.css */
+@import './base.css'; /* base.css는 그대로 둡니다. */
+
+/* 기존의 #app 스타일과 @media (min-width: 1024px) { ... } 블록을
+  모두 삭제하고 아래 내용으로 대체합니다.
+*/
+
+#app {
+  font-weight: normal;
+  /* 모든 max-width, margin, padding, display: grid 등
+    레이아웃을 제한하는 스타일을 여기서 제거합니다.
+  */
+} 
+
+/* 링크 기본 스타일 */
+a,
+.green {
+  text-decoration: none;
+  color: hsla(160, 100%, 37%, 1);
+  transition: 0.4s;
+}
+
+@media (hover: hover) {
+  a:hover {
+    background-color: hsla(160, 100%, 37%, 0.2);
+  }
+} 
